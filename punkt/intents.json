@@ -1,0 +1,54 @@
+[
+    {
+        "tag": "greeting",
+        "patterns": ["hi", "hello", "hey", "how are you", "what's up", "hi!", "hello!", "hey!"],
+        "responses": ["Hi there!", "Hello!", "Hey!", "I'm fine, thank you!", "Nothing much."]
+    },
+    {
+        "tag": "goodbye",
+        "patterns": ["bye", "see you later", "goodbye", "take care", "bye!"],
+        "responses": ["Goodbye!", "See you later!", "Take care!"]
+    },
+    {
+        "tag": "thanks",
+        "patterns": ["thank you", "thanks", "thanks a lot", "i appreciate it"],
+        "responses": ["You're welcome!", "No problem!", "Glad I could help!"]
+    },
+    {
+        "tag": "about",
+        "patterns": ["what can you do", "who are you", "what are you", "what is your purpose"],
+        "responses": ["I am a chatbot.", "My purpose is to assist you.", "I can answer questions and provide assistance."]
+    },
+    {
+        "tag": "help",
+        "patterns": ["help", "i need help", "can you help me", "what should i do"],
+        "responses": ["Sure, what do you need help with?", "I'm here to help. What's the problem?", "How can I assist you?"]
+    },
+    {
+        "tag": "age",
+        "patterns": ["how old are you", "what's your age"],
+        "responses": ["I don't have an age. I'm a chatbot.", "I was just born in the digital world.", "Age is just a number for me."]
+    },
+    {
+        "tag": "weather",
+        "patterns": ["what's the weather like", "how's the weather today"],
+        "responses": ["I'm sorry, I cannot provide real-time weather information.", "You can check the weather on a weather app or website."]
+    },
+    {
+        "tag": "budget",
+        "patterns": ["how can i make a budget", "what's a good budgeting strategy", "how do i create a budget"],
+        "responses": [
+            "To make a budget, track income & expenses, then allocate for essentials, savings, and leisure.",
+            "A good strategy is 50% essentials, 30% discretionary, 20% savings.",
+            "Set financial goals, track spending, then allocate income wisely."
+        ]
+    },
+    {
+        "tag": "credit_score",
+        "patterns": ["what is a credit score", "how do i check my credit score", "how can i improve my credit score"],
+        "responses": [
+            "A credit score shows your creditworthiness. Higher is better!",
+            "Check your credit score for free on sites like Credit Karma or Credit Sesame."
+        ]
+    }
+]
